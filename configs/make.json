@@ -2,8 +2,8 @@
     "name": "mpv",
     "desc": "app description",
     "kind": "sync",
+    "mode": "main",
     "source": {
-        "mode": "main",
         "name": "mpv",
         "type": "extra",
         "repo": "https://gitlab.archlinux.org/archlinux/packaging/packages/mpv",
