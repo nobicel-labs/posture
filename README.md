@@ -24,18 +24,18 @@ Package description
 | Last Updated      |               |   
  
 
-| Dependencies      | Make Dependencies   | Required By |
-|-------------------|---------------------|-------------|
-| Architecture      |                     |             |
-| Repository        |                     |             |
-| Upstream          |                     |             |
-| License(s)        |                     |             |
-| Maintainers       |                     |             |
-| Package Size      |                     |             |
-| Installed Sise    |                     |             |
-| Last Buid         |                     |             |
-| Signature Date    |                     |             |
-| Last Updated      |                     |             |
+| Dependencies      | Make Dependencies   | Optional Dependencies | Check Dependencies  | Required By  | 
+|-------------------|---------------------|-----------------------| --------------------| -------------|
+| Architecture      |                     |                       |                     |              |
+| Repository        |                     |                       |                     |              |
+| Upstream          |                     |                       |                     |              |
+| License(s)        |                     |                       |                     |              |
+| Maintainers       |                     |                       |                     |              |
+| Package Size      |                     |                       |                     |              |
+| Installed Size    |                     |                       |                     |              |
+| Last Build        |                     |                       |                     |              |
+| Signature Date    |                     |                       |                     |              |
+| Last Updated      |                     |                       |                     |              |
 
 # Actions
 [Report](https://github.com/radova-packs/tracker/issues)
