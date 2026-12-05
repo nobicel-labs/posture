@@ -1,36 +1,31 @@
 {
-  "name": "filesystem",
-  "repo": "https://gitlab.archlinux.org/archlinux/packaging/packages/filesystem.git",
-  "description": "Give a descrptive description for this package",
-  "targets": [
-		{
-			"os": "linux",
-			"arch": "x86_64",
-			"format": "tar.zst"
-		},
-		{
-			"os": "linux",
-			"arch": "aarch64",
-			"format": "tar.zst"
-		}
-	],
-	"builder": {
-		"script": "scripts/build.sh",
-		"artifacts": [
-			"dist/*.tar.zst"
-		]
-	},
-	"publish": {
-		"enabled": true,
-		"destination": "github-release"
-	},
-	"configs": {
-		"config/hyprland.lua": "/usr/share/hypr/hyprland.lua",
-		"usr/lib/systemd/user/hyprland.service": "usr/lib/systemd/user/hyprland.service"
-	},
-	"assets": {
-		"assets/wall-0.png": "/usr/share/hypr/wall-0.png",
-		"assets/wall-1.png": "/usr/share/hypr/wall-1.png",
-		"assets/wall-2.png": "/usr/share/hypr/wall-2.png"
-	}
+    "name": "mpv",
+    "desc": "app description",
+    "kind": "sync",
+    "source": {
+        "mode": "main",
+        "name": "mpv",
+        "type": "extra",
+        "repo": "https://gitlab.archlinux.org/archlinux/packaging/packages/mpv",
+        "file": "",
+        "sign": ""
+    },
+    "publish": {
+        "group": "extra",
+        "distro": "radova",
+        "enabled": true,
+        "hosting": "self"
+    },
+    "patched": {
+        "config/example-1.conf": "/usr/share/example/conf-1.conf",
+        "config/example-2.conf": "/usr/share/example/conf-2.conf"
+    },
+    "configs": {
+        "config/example-1.conf": "/usr/share/example/conf-1.conf",
+        "config/example-2.conf": "/usr/share/example/conf-2.conf"
+    },
+    "assets": {
+        "assets/example-1.png": "/usr/share/background/example-1.png",
+        "assets/example-2.png": "/usr/share/background/example-2.png"
+    }
 }
