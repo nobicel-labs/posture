@@ -1,7 +1,7 @@
 {
     "name": "float-lyrics",
     "kind": "appimage",
-    "mode": "source",
+    "mode": "pack",
     "desc": "app description",
     "repo": "jasonnn404/FloatLyrics",
     "publish": {
