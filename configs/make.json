@@ -1,9 +1,9 @@
 {
-    "name": "google-chrome",
+    "name": "aide",
     "kind": "sync",
     "mode": "aur",
     "desc": "app description",
-    "link": "https://gitlab.archlinux.org/archlinux/packaging/packages/mpv",
+    "link": "https://github.com/aide/aide.git",
     "publish": {
         "group": "extra",
         "rename": "gogol",
