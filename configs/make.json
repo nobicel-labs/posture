@@ -2,9 +2,9 @@
     "name": "mpv",
     "desc": "app description",
     "kind": "sync",
-    "mode": "main",
+    "mode": "aur",
     "source": {
-        "name": "mpv",
+        "name": "google-chrome",
         "type": "extra",
         "repo": "https://gitlab.archlinux.org/archlinux/packaging/packages/mpv",
         "file": "",
