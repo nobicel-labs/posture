@@ -1,9 +1,9 @@
 {
-    "name": "aide",
-    "kind": "sync",
+    "name": "float-lyrics",
+    "kind": "appimage",
     "mode": "source",
     "desc": "app description",
-    "link": "https://github.com/aide/aide.git",
+    "repo": "jasonnn404/FloatLyrics",
     "publish": {
         "group": "extra",
         "rename": "gogol",
