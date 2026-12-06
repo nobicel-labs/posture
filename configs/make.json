@@ -1,17 +1,12 @@
 {
-    "name": "mpv",
-    "desc": "app description",
+    "name": "google-chrome",
     "kind": "sync",
     "mode": "aur",
-    "source": {
-        "name": "google-chrome",
-        "type": "extra",
-        "repo": "https://gitlab.archlinux.org/archlinux/packaging/packages/mpv",
-        "file": "",
-        "sign": ""
-    },
+    "desc": "app description",
+    "link": "https://gitlab.archlinux.org/archlinux/packaging/packages/mpv",
     "publish": {
         "group": "extra",
+        "rename": "gogol",
         "distro": "radova",
         "enabled": true,
         "hosting": "self"
