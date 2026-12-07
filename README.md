@@ -16,7 +16,7 @@
 | Repository        | [FILL_DATA]       |
 | Upstream          | [FILL_DATA]       |   
 | License(s)        | [FILL_DATA]       |   
-| Maintainers       | Al Muhdil Karim   |   
+| Maintainers       | [FILL_DATA]       |   
 | Package Size      | [FILL_DATA]       |   
 | Installed Sise    | [FILL_DATA]       |   
 | Last Buid         | [FILL_DATA]       |   
