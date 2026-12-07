@@ -6,7 +6,11 @@
 
 [PACKAGE_DESCRIPTION]
 
-[!See Documentation]( https://packer.radova/[PACKAGE_NAME] )
+# Actions
+[Documentation]( https://packer.radova/[PACKAGE_NAME] )
+[Report](https://github.com/radova-packs/tracker/issues)
+[Forum](https://github.com/radova-packs/tracker/discussions/landing)
+
 
 # Metadata
 
@@ -37,7 +41,5 @@
 | [FILL_DATA]       | [FILL_DATA]         |  [FILL_DATA]          | [FILL_DATA]         | [FILL_DATA]  |
 | [FILL_DATA]       | [FILL_DATA]         |  [FILL_DATA]          | [FILL_DATA]         | [FILL_DATA]  |
 
-# Actions
-[Report](https://github.com/radova-packs/tracker/issues)
-[Forum](https://github.com/radova-packs/tracker/discussions/landing)
+
 
