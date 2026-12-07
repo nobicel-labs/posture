@@ -1,31 +1,27 @@
 # [PACKAGE_NAME] 
 
-**[PACKAGE_LEAD]**
+**[PACKAGE_DESCRIPTION]**
+**[PACKAGE_SCREENSHOTS]**
 
-[Project Screenshot](assets/image/readme.webp)
-
-[PACKAGE_DESCRIPTION]
-
-# Actions
-[Documentation]( https://packer.radova/[PACKAGE_NAME] )
-[Report](https://github.com/radova-packs/tracker/issues)
-[Forum](https://github.com/radova-packs/tracker/discussions/landing)
+[![Documentation](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://packer.radova/[PACKAGE_NAME])
+[![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/radova-packs/tracker/issues)
+[![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/radova-packs/tracker/discussions/landing)
 
 
 # Metadata
 
-| Meta              | Description   |
-|-------------------|---------------|
-| Architecture      | [FILL_DATA]   |   
-| Repository        | [FILL_DATA]   |
-| Upstream          | [FILL_DATA]   |   
-| License(s)        | [FILL_DATA]   |   
-| Maintainers       | [FILL_DATA]   |   
-| Package Size      | [FILL_DATA]   |   
-| Installed Sise    | [FILL_DATA]   |   
-| Last Buid         | [FILL_DATA]   |   
-| Signature Date    | [FILL_DATA]   |   
-| Last Updated      | [FILL_DATA]   |   
+| Meta              | Description       |
+|-------------------|-------------------|
+| Architecture      | [FILL_DATA]       |   
+| Repository        | [FILL_DATA]       |
+| Upstream          | [FILL_DATA]       |   
+| License(s)        | [FILL_DATA]       |   
+| Maintainers       | Al Muhdil Karim   |   
+| Package Size      | [FILL_DATA]       |   
+| Installed Sise    | [FILL_DATA]       |   
+| Last Buid         | [FILL_DATA]       |   
+| Signature Date    | [FILL_DATA]       |   
+| Last Updated      | [FILL_DATA]       |   
  
 
 | Dependencies      | Make Dependencies   | Optional Dependencies | Check Dependencies  | Required By  | 
