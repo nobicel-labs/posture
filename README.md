@@ -1,15 +1,12 @@
 # [PACKAGE_NAME] 
 
-**[PACKAGE_DESCRIPTION]**
-
 [![Documentation](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://packer.radova/[PACKAGE_NAME])
 [![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/issues)
 [![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/discussions/landing)
 
-[![PACKAGE_SCREENSHOTS](/assets/image/readme.webp)]() 
+**[PACKAGE_DESCRIPTION]**  
 
-
-
+[![PACKAGE_SCREENSHOTS](/assets/image/readme.webp)]()  
 
 # Overview
 
