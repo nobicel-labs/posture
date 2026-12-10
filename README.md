@@ -11,34 +11,24 @@
 
 
 
-# Metadata
+# Overview
 
 | Meta              | Description       |
 |-------------------|-------------------|
-| Architecture      | [FILL_DATA]       |   
-| Repository        | [FILL_DATA]       |
-| Upstream          | [FILL_DATA]       |   
-| License(s)        | [FILL_DATA]       |   
-| Maintainers       | [FILL_DATA]       |   
-| Package Size      | [FILL_DATA]       |   
-| Installed Sise    | [FILL_DATA]       |   
-| Last Buid         | [FILL_DATA]       |   
-| Signature Date    | [FILL_DATA]       |   
-| Last Updated      | [FILL_DATA]       |   
- 
+| Architecture      | [ARCH_DATA]       |   
+| Repository        | [REPO_DATA]       |
+| Upstream          | [UPST_DATA]       |   
+| License(s)        | [LICE_DATA]       |   
+| Maintainers       | [MAIN_DATA]       |   
+| Package Size      | [SIZE_DATA]       |   
+| Installed Sise    | [INST_DATA]       |   
+| Last Buid         | [LAST_DATA]       |    
+| Last Updated      | [UPDT_DATA]       |   
+| Signature Date    | [SIGN_DATA]       | 
 
 | Dependencies      | Make Dependencies   | Optional Dependencies | Check Dependencies  | Required By  | 
 |-------------------|---------------------|-----------------------| --------------------| -------------|
-| [FILL_DATA]       | [FILL_DATA]         |  [FILL_DATA]          | [FILL_DATA]         | [FILL_DATA]  |
-| [FILL_DATA]       | [FILL_DATA]         |  [FILL_DATA]          | [FILL_DATA]         | [FILL_DATA]  |
-| [FILL_DATA]       | [FILL_DATA]         |  [FILL_DATA]          | [FILL_DATA]         | [FILL_DATA]  |
-| [FILL_DATA]       | [FILL_DATA]         |  [FILL_DATA]          | [FILL_DATA]         | [FILL_DATA]  |
-| [FILL_DATA]       | [FILL_DATA]         |  [FILL_DATA]          | [FILL_DATA]         | [FILL_DATA]  |
-| [FILL_DATA]       | [FILL_DATA]         |  [FILL_DATA]          | [FILL_DATA]         | [FILL_DATA]  |
-| [FILL_DATA]       | [FILL_DATA]         |  [FILL_DATA]          | [FILL_DATA]         | [FILL_DATA]  |
-| [FILL_DATA]       | [FILL_DATA]         |  [FILL_DATA]          | [FILL_DATA]         | [FILL_DATA]  |
-| [FILL_DATA]       | [FILL_DATA]         |  [FILL_DATA]          | [FILL_DATA]         | [FILL_DATA]  |
-| [FILL_DATA]       | [FILL_DATA]         |  [FILL_DATA]          | [FILL_DATA]         | [FILL_DATA]  |
+| [DEPS_DATA]       | [MAKE_DATA]         |  [OPTS_DATA]          | [CHECK_DATA]        | [REQS_DATA]  |
 
 
 
