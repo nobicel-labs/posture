@@ -24,7 +24,9 @@
 | Last Updated      | [UPDT_DATA]       |   
 | Signature Date    | [SIGN_DATA]       | 
 
-| Dependencies      | Make Dependencies   | Optional Dependencies | Check Dependencies  | Required By  | 
+# Dependencies
+
+| Main              | Make                | Optional              | Check               | Required     | 
 |-------------------|---------------------|-----------------------| --------------------| -------------|
 | [DEPS_DATA]       | [MAKE_DATA]         |  [OPTS_DATA]          | [CHECK_DATA]        | [REQS_DATA]  |
 
