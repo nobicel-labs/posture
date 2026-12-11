@@ -4,7 +4,8 @@
 [![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/issues)
 [![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/discussions/landing)
 
-**DESCRIPTION**  
+**DESCRIPTION**
+
 [PACKAGE_DESCRIPTOR]
 
 
