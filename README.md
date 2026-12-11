@@ -7,7 +7,7 @@
 **DESCRIPTION**  
 [PACKAGE_DESCRIPTOR]
 
-[image](/assets/image/readme.webp)  
+![image](/assets/image/readme.webp)  
 
 **OVERVIEW**
 
