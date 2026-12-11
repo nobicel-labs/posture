@@ -9,7 +9,7 @@
 
 [image](/assets/image/readme.webp)  
 
-# Overview
+**Overview**
 
 | Meta              | Description       |
 |-------------------|-------------------|
@@ -24,7 +24,7 @@
 | Last Updated      | [UPDT_DATA]       |   
 | Signature Date    | [SIGN_DATA]       | 
 
-# Dependencies
+**Dependencies**
 
 | Main              | Make                | Optional              | Check               | Required     | 
 |-------------------|---------------------|-----------------------| --------------------| -------------|
